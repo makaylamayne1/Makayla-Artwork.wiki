@@ -32,7 +32,6 @@ _**Here is another digital painting**_
 _**A digital painting inspired by the lyre **_
 ![Lyre](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/42189729-6ce6-4715-8426-14f13b58ad90)
 
-##Thanks for looking through my portfolio!
-##All of these were created in the year 2023
+
 
 
