@@ -1,5 +1,4 @@
-## Hello !
-### Here are some of my artworks 
+
 
 ![Strawberries](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/681934e2-7199-4911-8790-334a43b1d07b)
 
