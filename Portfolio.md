@@ -16,9 +16,6 @@
 
 ![Mad](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/fba8bccf-8d4c-4330-99dc-1b83bca69172)
 
-_**A hypothetical business poster or photo for social media made on photoshop...**_
-![advertisement1](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/f0eb3600-4d9d-445a-9c94-b7aafb7f12eb)
-
 ![cloud](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/a0397378-4d02-4645-85ea-03cc77c83338)
 
 ![Lyre](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/42189729-6ce6-4715-8426-14f13b58ad90)
