@@ -21,10 +21,8 @@
 
 ![woman](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/aa2dc51b-b805-4e2c-b452-d14cd0c50130)
 
-**_I like to experiment with different styles and colors_**
 ![coupledifferentstyle](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/f12b43bb-c72f-4a1a-8aab-3308ff3499dc)
 
 ![cixi ](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/e4fc2602-d7b7-4d68-91fa-cab163396fbd)
 
-## Have a wonderful day 
-### -Makayla Mayne 
+
