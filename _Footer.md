@@ -1,2 +1,2 @@
 Welcome to my portfolio! 
-Click to the right under portfolio you will be able to see my work.
+![image of a girl crying honey](https://photos.app.goo.gl/U3y3nRQxmmjD16zJ6)
