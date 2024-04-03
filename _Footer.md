@@ -1,2 +1,1 @@
-Welcome to my portfolio! 
-![image of a girl crying honey](https://photos.app.goo.gl/U3y3nRQxmmjD16zJ6)
+![Honey1](https://github.com/makaylamayne1/Makayla-Artwork/assets/113385823/325b0452-ba94-4e1d-85c5-a11a769110bd)
