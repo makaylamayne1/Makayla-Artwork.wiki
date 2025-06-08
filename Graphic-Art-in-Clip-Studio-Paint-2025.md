@@ -1,1 +1,0 @@
-I really love Clip Studio Paint too! It works wonderful!
